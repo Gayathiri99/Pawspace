@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Google Form</title>
+    <link rel="stylesheet" href="df_style.css">
+</head>
+<body >
+
+
+<div class="container">
+
+    <div class="card">
+        <h2>User Registration</h2>
+        <p>Fill the form carefully</p>
+
+        <div class="field">
+            <input type="text" id="name" required>
+            <label>Full Name</label>
+        </div>
+
+        <div class="field">
+            <input type="email" id="email" required>
+            <label>Email</label>
+        </div>
+
+        <div class="field">
+            <input type="tel" id="phone" required>
+            <label>Mobile</label>
+        </div>
+
+        <div class="field">
+            <select id="course" required>
+                <option value=""></option>
+                <option>Java</option>
+                <option>Python</option>
+                <option>React</option>
+                <option>.NET</option>
+            </select>
+            <label>Course</label>
+        </div>
+
+        <div class="field">
+            <textarea id="msg"></textarea>
+            <label>Message</label>
+        </div>
+
+        <button >Submit</button>
+
+     
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

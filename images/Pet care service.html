@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- saved from url=(0041)http://127.0.0.1:5500/pawspace/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Pet care service</title>
+    
+<link rel="shortcut icon" href="./Pet care service_files/logo1.jpg" width="10" height="10"><link rel="stylesheet" href="./Pet care service_files/style.css"></head>
+<body>
+    <header>
+        <nav class="navbar">
+            
+            <h1 class="logo"><img src="./Pet care service_files/logo1.jpg" width="20" height="20"> Pawspace</h1>
+
+            <ul class="nav-links">
+                <li><a href="http://127.0.0.1:5500/pawspace/index1.html">Home</a></li>
+                <li><a href="http://127.0.0.1:5500/pawspace/index.html#">About Us</a></li>
+                <li><a href="http://127.0.0.1:5500/pawspace/index.html#">Our Services</a></li>
+                <li><a href="http://127.0.0.1:5500/pawspace/index.html#">Explore Breeds</a></li>
+                <li><a href="http://127.0.0.1:5500/pawspace/index.html#">For Corporates</a></li>
+                <li><a href="http://127.0.0.1:5500/pawspace/index.html#">Download App</a></li>
+                <li><a href="http://127.0.0.1:5500/pawspace/index.html#">Blogs</a></li>
+                <li><a href="http://127.0.0.1:5500/pawspace/index.html#">Contact Us</a></li>
+                <button class="nav-button">Become a Pet Carer</button>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero">
+        <!-- <img src="/pawspace/images/bg1.jpg" width="100%" height="2%"> -->
+         <div class="column">
+        <div class="hero-title">
+            <h1>One-Stop Solution For All Pet-Care Services</h1><br><br>
+            <p>9 services, 1000+ vetted partners, 50K app downloads &amp; ★ 4.5 rating</p><br><br>
+            <p>
+1,900+ Google reviews (★ 4.5)|📱 50,000+ app downloads|🏠 40,000+ orders delivered|👥 25,000+ happy pet parents - 35,000+ Happy pets<br><br>
+⭐ ⭐ 5 plus years of delivering exceptional pet care services⭐⭐</p>
+        </div></div>
+
+
+        <div class="column">
+        <div class="container">
+            <h1>Connect with us</h1>
+            <div class="field">
+            <input type="text" placeholder="Name" required="">
+            </div>
+            <div class="field">
+            <select>
+                <option>Select services</option>
+                <option>Pet Grooming</option>
+                <option>Pet Sitting</option>
+                <option>Pet Taxi/Cab</option>
+                <option>Pet Relocation</option>
+                <option>Pet Funeral Services</option>
+            </select>
+            </div>
+            <div class="field">
+            <select>
+                <option>Select Location</option>
+                <option>Bangalore</option>
+                <option>Hyderabad</option>
+                <option>Chennai</option>
+                <option>Coimbatore</option>
+                <option>Pune</option>
+            </select>
+            </div>
+            <div class="field">
+            <input type="tel" placeholder="Whatsapp number" required="">
+            </div>
+            <div class="field">
+                <input type="email" placeholder="Email" required="">
+            </div>
+             <button onclick="window.open(&#39;submit.html&#39;,&#39;_blank&#39;)" class="button">Book Now</button>
+
+
+        </div>
+
+    </div>
+</div>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>

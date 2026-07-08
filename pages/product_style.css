@@ -1,0 +1,269 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+nav{
+    background:#17375e;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul a{
+    color:white;
+    text-decoration:none;
+}
+
+.cart{
+    font-size:18px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+    url("https://images.unsplash.com/photo-1517849845537-4d257902454a?w=1200");
+    background-size:cover;
+    color:white;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:50px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px;
+    color:#444;
+}
+
+.card button{
+    margin:15px;
+    padding:10px 20px;
+    border:none;
+    background:#28a745;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:#218838;
+}
+/* Shopping Cart */
+.cart-section{
+    background:white;
+    margin:30px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.cart-section ul{
+    list-style:none;
+    margin:15px 0;
+}
+
+.cart-section li{
+    margin:10px 0;
+    display:flex;
+    justify-content:space-between;
+}
+
+.cart-section button{
+    padding:5px 10px;
+    border:none;
+    background:red;
+    color:white;
+    border-radius:4px;
+    cursor:pointer;
+}
+/* Coupon */
+/* .coupon-box{
+    margin-top:15px;
+    text-align: center;
+}
+
+.coupon-box input{
+    padding:10px;
+    width:180px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.coupon-box button{
+    padding:10px 15px;
+    background:#ff9800;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.coupon-box button:hover{
+    background:#e68900;
+}
+
+#coupon-msg{
+    margin-top:8px;
+    font-weight:bold;
+} */
+
+.coupon-container{
+    width:90%;
+    max-width:500px;
+    margin:20px auto;
+    padding:20px;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.coupon-container h3{
+    text-align:center;
+    margin-bottom:15px;
+    color:#333;
+}
+
+.coupon-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+    margin-bottom:10px;
+    border:2px dashed #ff9800;
+    border-radius:8px;
+    background:#fffaf3;
+}
+
+.coupon-card h4{
+    margin:0;
+    color:#ff9800;
+}
+
+.coupon-card p{
+    margin:0;
+    font-size:14px;
+    color:#555;
+}
+
+.coupon-card button{
+    padding:8px 15px;
+    background:#ff9800;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.coupon-card button:hover{
+    background:#e68900;
+}
+
+.coupon-input{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+}
+
+.coupon-input input{
+    flex:1;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.coupon-input button{
+    padding:10px 15px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.coupon-input button:hover{
+    background:#45a049;
+}
+
+#coupon-msg{
+    margin-top:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+#coupon-btn:disabled{
+    background: #cccccc;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+/* Media Query */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+}
